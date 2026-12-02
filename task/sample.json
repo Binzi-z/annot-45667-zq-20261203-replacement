@@ -1,0 +1,53 @@
+{
+  "tickets": [
+    {
+      "id": "a",
+      "device": "model-1"
+    },
+    {
+      "id": "b",
+      "device": "model-1"
+    },
+    {
+      "id": "c",
+      "device": "model-1"
+    }
+  ],
+  "links": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "b",
+      "c"
+    ],
+    [
+      "a",
+      "c"
+    ]
+  ],
+  "remove": [
+    "a",
+    "b"
+  ],
+  "revision": {
+    "base": 3,
+    "transactions": [
+      {
+        "unlink": [
+          "a",
+          "b"
+        ],
+        "base": 3
+      },
+      {
+        "link": [
+          "b",
+          "c"
+        ],
+        "base": 3
+      }
+    ]
+  }
+}
